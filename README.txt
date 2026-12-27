@@ -16,7 +16,7 @@ FEATURES
 - Call, email and WhatsApp links.
 
 CONTACT
-Phone: +91 99447 52393
+Phone: +91 96556 33335
 Email: srmproperties2010@gmail.com
 
 DEPLOY
@@ -27,7 +27,7 @@ The generated villa and plotted-layout images are illustrative. Do not present t
 
 FINAL HEADER UPDATE
 - Removed the redundant "Contact Us" text beside the phone number.
-- The phone icon and 99447 52393 number remain one clickable tel: link.
+- The phone icon and 96556 33335 number remain one clickable tel: link.
 - Replaced the header logo with the exact original logo image supplied by the customer.
 - Cropped excess white margin and enlarged it in a wide rectangular white logo panel.
 - Responsive sizing retained for desktop and mobile.
@@ -41,8 +41,16 @@ LATEST BRAND + HERO UPDATE
 - Villa and plot hero visuals are illustrative marketing imagery, not verified SRM project photographs.
 
 FLOATING CONTACT + FOOTER UPDATE
-- Fixed bottom-left floating blue direct-call button for +91 99447 52393.
+- Fixed bottom-left floating blue direct-call button for +91 96556 33335.
 - Fixed bottom-right floating green WhatsApp chat button with prefilled enquiry message.
 - Both controls remain visible while scrolling and include accessible labels.
 - Rebuilt footer as a premium charcoal multi-column section with SRM brand, quick navigation, phone, email and WhatsApp contact details.
 - Added responsive footer layout and mobile safe-area spacing.
+
+
+LATEST LOGO + CONTACT UPDATE
+- Replaced the horizontal logo asset with the newly supplied metallic gold/silver SRM Properties logo.
+- Enlarged the header logo in a premium light rectangular panel for clear visibility against the dark navigation.
+- Enlarged the footer logo and retained the full tagline artwork.
+- Updated every call, WhatsApp, header, footer, contact section and metadata phone reference to +91 96556 33335.
+- Direct call links use tel:+919655633335; WhatsApp links use https://wa.me/919655633335.
